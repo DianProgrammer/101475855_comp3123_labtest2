@@ -67,3 +67,9 @@ Getting weather information.
 ## Notes
 
 Toronto is the default city. Temperature is in Celsius. Weather conditions are grouped into simple categories.
+
+## Live Website
+
+https://101475855-comp3123-labtest2.vercel.app
+
+![Vercel](screenshots/vercel.png)
