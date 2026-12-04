@@ -1,16 +1,69 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+COMP3123 - Lab Test 2
 
-Currently, two official plugins are available:
+Student ID: 101475855
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Project
 
-## React Compiler
+This is a simple weather app using React. User can search for a city and see the weather information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## API
 
-## Expanding the ESLint configuration
+For this project I used Open-Meteo API. I used Geocoding API to find city location and Weather API to get weather information. No API key is needed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies
+
+I used React, Axios, RxJS, React Icons and CSS for this project.
+
+## How to Run
+
+First run `npm install` and then `npm run dev`.
+
+## Features
+
+User can search for different cities and see temperature, humidity, wind speed and other weather details. Icon and background color change based on weather condition.
+
+If city is not found, the app shows an error message.
+
+## Screenshots
+
+### Toronto
+
+Default city when app opens.
+
+![Toronto](screenshots/toronto.png)
+
+### Dubai
+
+Weather information for Dubai.
+
+![Dubai](screenshots/dubai.png)
+
+### Tokyo
+
+Weather information for Tokyo.
+
+![Tokyo](screenshots/Tokyo.png)
+
+### Error Message
+
+City not found.
+
+![Error](screenshots/error.png)
+
+### Postman - Geocoding API
+
+Getting city location.
+
+![Geocoding](screenshots/postman-geocoding.png)
+
+### Postman - Weather API
+
+Getting weather information.
+
+![Weather](screenshots/postman-weather.png)
+
+## Notes
+
+Toronto is the default city. Temperature is in Celsius. Weather conditions are grouped into simple categories.
